@@ -170,7 +170,7 @@ The observed responses distinguished an unknown username from an incorrect passw
 
 Manual testing demonstrated that the patient login form was vulnerable to SQL injection.
 
-During the authorised test, the username input `admin' -- ` combined with a random password was accepted by the application. The application granted access to the patient portal without a valid password.
+During the authorised test, the username input `xxxxx' -- ` combined with a random password was accepted by the application. The application granted access to the patient portal without a valid password.
 
 SQLMap did not independently confirm the vulnerability during the initial automated test. Its results were inconclusive because of unstable responses and repeated HTTP 400 responses. The successful manual login demonstration provided direct evidence of the authentication bypass.
 
@@ -416,8 +416,6 @@ Patient information, employee personal information, national identification deta
 Do not publish raw records or unredacted screenshots in a public portfolio.
 
 Due to the confidential nature of the information discovered during testing, only selected and sanitised screenshots are included in this report. Additional evidence was retained privately for assessment verification.
-
-
 
 
 
