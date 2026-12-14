@@ -417,6 +417,7 @@ Do not publish raw records or unredacted screenshots in a public portfolio.
 
 Due to the confidential nature of the information discovered during testing, only selected and sanitised screenshots are included in this report. Additional evidence was retained privately for assessment verification.
 
+https://github.com/RotexilvaTech/NETWORKWALKS-B084-WK4-MEDIROZA-PENETRATION-_TESTING/tree/RotexilvaTech-patch-1/Medi%20screenshot
 ---
 
 <p align="center">
@@ -427,23 +428,3 @@ Due to the confidential nature of the information discovered during testing, onl
   <sub>Cybersecurity Internship | Networkwalks | Batch B084</sub>
 </p>
 
-
-Week4-Mediroza-Penetration-Testing/
-│
-├── README.md
-│
-├── report/
-│   └── 
-│
-└── evidence/
-    ├── M1-01-reconnaissance.png
-    ├── M1-02-login-inspection.png
-    ├── M1-03-sql-injection.png
-    ├── M1-04-portal-access.png
-    ├── M1-05-pdf-download.png
-    ├── M2-01-password-recovery.png
-    ├── M2-02-pdf-decryption.png
-    ├── M3-01-metadata-analysis.png
-    ├── M3-02-directory-listing.png
-    ├── M3-03-database-backup.png
-    └── M3-04-database-analysis.png
